@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Investment - Comrade Service Company</title>
+  <link rel="stylesheet" href="inves.css">
+</head>
+<body>
+  <header>
+    <div class="logo"><img src="c:\Users\max\Downloads\FullLogo.jpg" alt="Logo"></div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="investment.html" class="active">Investment</a></li>
+        <li><a href="contacts.html">Contacts</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Investment Records</h2>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contacts.html">Contacts</a></li>
+            <li><a href="products.html">Products</a></li>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Amount Invested</th>
+          <th>Date & Time</th>
+          <th>Investor ID</th>
+          <th>Guarantors</th>
+          <th>Items</th>
+          <th>Duration</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>James Mwangi</td>
+          <td>KSh 200,000</td>
+          <td>05 Feb 2026, 14:00</td>
+          <td>INV001</td>
+          <td>Grace Njeri</td>
+          <td>Shares, Bonds</td>
+          <td>36 months</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>New Investment Entry</h3>
+    <form class="user-form">
+      <label>Name:</label>
+      <input type="text" name="name" required>
+
+      <label>Amount Invested:</label>
+      <input type="number" name="amount_invested" required>
+
+      <label>Date & Time:</label>
+      <input type="datetime-local" name="date_time" required>
+
+      <label>Investor ID:</label>
+      <input type="text" name="investor_id" required>
+
+      <label>Guarantors:</label>
+      <input type="text" name="guarantors">
+
+      <label>Items:</label>
+      <input type="text" name="items">
+
+      <label>Duration (months):</label>
+      <input type="number" name="duration" required>
+
+      <button type="submit">Submit Investment</button>
+    </form>
+  </main>
+
+  <footer>
+        <p>Need help? Call us directly: 
+   <a href="tel:+0708502583">+254 708502583</a>
+</p>
+    <p>&copy; 2026 Comrade Service Company</p>
+    <div class="social">
+      <a href="#">🌐 Facebook</a>
+      <a href="#">🐦 Twitter</a>
+      <a href="#">💼 LinkedIn</a>
+       <li><a href="products.html">Products</a></li>
+       <li><a href="contacts.html">Contacts</a></li>
+    </div>
+  </footer>
+</body>
+</html>
